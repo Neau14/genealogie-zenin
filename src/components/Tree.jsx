@@ -1,6 +1,9 @@
 import React, { useRef, useEffect, useState } from 'react';
 import './Tree.css';
 
+const aliveNames = ["Aito Zenin", "Ryu Zenin", "Yaiko Zenin", "Shinjiki Zenin", "Kyojin Zenin"];
+const isDead = (name) => name && !aliveNames.includes(name);
+
 const TreeNode = ({ node }) => {
   return (
     <li>
@@ -15,12 +18,14 @@ const TreeNode = ({ node }) => {
         <div className="node-wrapper">
           <div className="node-card">
             <span className="node-name">{node.name}</span>
+            {isDead(node.name) && <span className="skull-icon" title="Décédé(e)">💀</span>}
           </div>
           {node.partner && (
             <>
               <div className="partner-line"></div>
               <div className="node-card partner-card">
                 <span className="node-name">{node.partner}</span>
+                {isDead(node.partner) && <span className="skull-icon" title="Décédé(e)">💀</span>}
               </div>
             </>
           )}
