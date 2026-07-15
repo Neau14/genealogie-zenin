@@ -13,6 +13,10 @@ function App() {
       <main>
         <Tree data={familyTree} />
       </main>
+      <div className="legend">
+        <div className="legend-item"><span>👑</span> Patriarche</div>
+        <div className="legend-item"><span>💀</span> Décédé(e)</div>
+      </div>
     </div>
   );
 }
