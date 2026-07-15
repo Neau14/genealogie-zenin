@@ -7,7 +7,7 @@ function App() {
   return (
     <div className="app">
       <header className="header">
-        <h1>Arbre Généalogique Zenin</h1>
+        <h1>Généalogie Zenin</h1>
         <p>La lignée de la famille Zenin</p>
       </header>
       <main>
