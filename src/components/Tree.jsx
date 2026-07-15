@@ -4,19 +4,28 @@ import './Tree.css';
 const TreeNode = ({ node }) => {
   return (
     <li>
-      <div className="node-wrapper">
-        <div className="node-card">
-          <span className="node-name">{node.name}</span>
+      {node.isHidden ? (
+        <div className="node-wrapper hidden-node">
+          <div className="pass-through-line"></div>
+          <div className="node-card" style={{ opacity: 0, pointerEvents: 'none' }}>
+            <span className="node-name">Dummy</span>
+          </div>
         </div>
-        {node.partner && (
-          <>
-            <div className="partner-line"></div>
-            <div className="node-card partner-card">
-              <span className="node-name">{node.partner}</span>
-            </div>
-          </>
-        )}
-      </div>
+      ) : (
+        <div className="node-wrapper">
+          <div className="node-card">
+            <span className="node-name">{node.name}</span>
+          </div>
+          {node.partner && (
+            <>
+              <div className="partner-line"></div>
+              <div className="node-card partner-card">
+                <span className="node-name">{node.partner}</span>
+              </div>
+            </>
+          )}
+        </div>
+      )}
       {node.children && node.children.length > 0 && (
         <ul>
           {node.children.map((child) => (

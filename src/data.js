@@ -51,15 +51,22 @@ export const familyTree = {
       ]
     },
     {
-      name: "Mei Zenin",
-      id: "21",
-      partner: "Kyojin Zenin",
+      name: "Hidden",
+      id: "hidden-1",
+      isHidden: true,
       children: [
         {
-          name: "???",
-          id: "22",
+          name: "Mei Zenin",
+          id: "21",
+          partner: "Kyojin Zenin",
           children: [
-            { name: "???", id: "23" }
+            {
+              name: "???",
+              id: "22",
+              children: [
+                { name: "???", id: "23" }
+              ]
+            }
           ]
         }
       ]

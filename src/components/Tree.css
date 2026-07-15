@@ -130,3 +130,18 @@
   width: 20px;
   background: rgba(255, 60, 60, 0.4);
 }
+
+/* Hidden node logic to align Mei and Kyojin */
+.hidden-node {
+  position: relative;
+}
+
+.pass-through-line {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: 50%;
+  border-left: 2px solid rgba(255, 60, 60, 0.4);
+  transform: translateX(-50%);
+  z-index: 1;
+}
