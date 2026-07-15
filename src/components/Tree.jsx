@@ -2,7 +2,9 @@ import React, { useRef, useEffect, useState } from 'react';
 import './Tree.css';
 
 const aliveNames = ["Aito Zenin", "Ryu Zenin", "Yaiko Zenin", "Shinjiki Zenin", "Kyojin Zenin"];
+const crownNames = ["Aito Zenin", "Zaheen Zenin", "Shu Zenin", "Kyoraku Zenin", "Shinra Zenin"];
 const isDead = (name) => name && !aliveNames.includes(name);
+const hasCrown = (name) => name && crownNames.includes(name);
 
 const TreeNode = ({ node }) => {
   return (
@@ -17,6 +19,8 @@ const TreeNode = ({ node }) => {
       ) : (
         <div className="node-wrapper">
           <div className="node-card">
+            {hasCrown(node.name) && <span className="crown-icon" title="Chef de clan">👑</span>}
+            {node.photo && <img src={node.photo} alt={node.name} className="node-photo" />}
             <span className="node-name">{node.name}</span>
             {isDead(node.name) && <span className="skull-icon" title="Décédé(e)">💀</span>}
           </div>
@@ -24,6 +28,7 @@ const TreeNode = ({ node }) => {
             <>
               <div className="partner-line"></div>
               <div className="node-card partner-card">
+                {hasCrown(node.partner) && <span className="crown-icon" title="Chef de clan">👑</span>}
                 <span className="node-name">{node.partner}</span>
                 {isDead(node.partner) && <span className="skull-icon" title="Décédé(e)">💀</span>}
               </div>

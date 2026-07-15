@@ -17,6 +17,7 @@ export const familyTree = {
             {
               name: "Zaheen Zenin",
               id: "8",
+              photo: "/zaheen.png",
               children: [
                 {
                   name: "Ryu Zenin",
@@ -31,6 +32,7 @@ export const familyTree = {
                 {
                   name: "Zed Zenin",
                   id: "13",
+                  photo: "/zed.png",
                   children: [{ name: "Shinjiki Zenin", id: "14" }]
                 }
               ]
