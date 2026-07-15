@@ -90,9 +90,9 @@
 
 .node-card {
   position: relative;
-  padding: 12px 20px;
+  padding: 14px 22px;
   font-family: 'Inter', sans-serif;
-  font-size: 14px;
+  font-size: 15px;
   font-weight: 600;
   border-radius: 12px;
   background: rgba(220, 38, 38, 0.15);
@@ -100,7 +100,7 @@
   border: 1px solid rgba(255, 60, 60, 0.3);
   color: #fff;
   box-shadow: 0 4px 15px rgba(220, 38, 38, 0.1);
-  min-width: 130px;
+  min-width: 140px;
   text-align: center;
   transition: all 0.3s ease;
   cursor: pointer;
@@ -178,11 +178,12 @@
 }
 
 .node-photo {
-  width: 55px;
-  height: 55px;
+  width: 70px;
+  height: 70px;
   border-radius: 50%;
   object-fit: cover;
   margin: 0 auto 8px auto;
   border: 2px solid rgba(255, 60, 60, 0.4);
   display: block;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
 }
